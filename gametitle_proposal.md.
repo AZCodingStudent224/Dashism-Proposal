@@ -61,3 +61,28 @@ Another game that I took inspiration from is “Cuphead.” One thing I took awa
 🕹️ Level 9: Goals
 
 I hope the players that play my game will feel excitement seeing all of the customization that there will be to offer in the game. I also hope that the user feels excitement and shock when seeing the boss fights and their special movements and difficulty. Since a lot of players enjoy difficulty, I hope they feel enjoyment when coursing through the game.Another thing I want my players to feel is adaptability when they keep dying on either the horizontal segments of the game or the boss fights. Additionally, I hope that my players will be engaged with the game and hooked onto the story. Lastly, I hope that the user experiences frustration with the boss fights that the game has to offer due to their difficulty. 
+
+User Story 1  
+As a fast-reader player, I want the ability to 2x speed the dialogue, so that I can read the dialogue quicker.
+
+Acceptance Criteria 1: The player can press ‘F’ on their keyboard or press a button(if mobile user) to 2x speed the dialogue   
+Acceptance Criteria 2: The game speeds the dialogue by 2x speed.
+
+User Story 2  
+As a completionist player, I want there to be side quests/stories that allow the player to get extra resources.
+
+Acceptance Criteria 1:The player can have the ability in the menu tab to do side quests in the vicinity for extra resources.  
+Acceptance Criteria 2:The game pauses the main story and gives full attention to the side quests when it is accepted by the user.
+
+User Story 3  
+As a casual, I want to have the option to pause the game, so that I can give my attention to something else. 
+
+Acceptance Criteria 1: The player can either press “P” on their keyboard or press a button on the top left of their screen(if mobile user) to pause the game.   
+Acceptance Criteria 2: The game shows a “Game Paused” in the middle of the screen and pauses all actions.
+
+Reflection:  
+The third user story was by far the easiest one to write as its simple to understand what the user is requesting.
+
+The second user story was the most difficult due to the way of inputting it into the game per user request. 
+
+They will help me get a better understanding for what im going to create for the mock-ups   
